@@ -11,7 +11,7 @@ import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 export function App() {
   return (
-    <div className="min-h-screen bg-luxury-black selection:bg-gold/30 selection:text-cream">
+    <div className="min-h-screen bg-luxury-black selection:bg-gold/30 selection:text-cream overflow-x-hidden">
       <Navbar />
       <main>
         <Hero />
